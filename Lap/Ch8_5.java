@@ -12,19 +12,22 @@ public class Ch8_5 {
         // Value = Another HashMap containing employee details
         HashMap<Integer, HashMap<String, Object>> employees = new HashMap<>();
 
-        // Add 3 employees manually
+        // Add 3 employees
+        //employee 1
         HashMap<String, Object> emp1 = new HashMap<>();
         emp1.put("name", "Chan Dara");
         emp1.put("salary", 800.0);
         emp1.put("department", "ITE");
         employees.put(1, emp1);
 
+        //employee 2
         HashMap<String, Object> emp2 = new HashMap<>();
         emp2.put("name", "Sok Sophea");
         emp2.put("salary", 900.0);
         emp2.put("department", "BioE");
         employees.put(2, emp2);
 
+        //employee 3
         HashMap<String, Object> emp3 = new HashMap<>();
         emp3.put("name", "Keo Tola");
         emp3.put("salary", 500.0);
@@ -32,7 +35,7 @@ public class Ch8_5 {
         employees.put(3, emp3);
 
         int choice;
-
+        //this program will ask user to choose a choice 
         do {
 
             // Menu
